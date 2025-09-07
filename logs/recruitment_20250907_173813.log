@@ -1,0 +1,168 @@
+2025-09-07 17:38:24,244 - AI_Recruiter - ERROR - Error processing resume: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-09-07 17:38:24,246 - AI_Recruiter - ERROR - Processing error: Client.__init__() got an unexpected keyword argument 'proxies'
+Traceback (most recent call last):
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\app.py", line 128, in main
+    result = asyncio.run(process_resume(file_path))
+  File "C:\Users\ACER\anaconda3\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\ACER\anaconda3\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ACER\anaconda3\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\app.py", line 53, in process_resume
+    orchestrator = OrchestratorAgent()
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\agents\orchestrator.py", line 12, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        name="Orchestrator",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        Maintain context and aggregate results from each stage.""",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\agents\base_agent.py", line 10, in __init__
+    self.ollama_client = OpenAI(
+                         ~~~~~~^
+        base_url="http://localhost:11434/v1",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        api_key="ollama",  # required but unused
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\aiagency\Lib\site-packages\openai\_client.py", line 112, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        version=__version__,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        _strict_response_validation=_strict_response_validation,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\aiagency\Lib\site-packages\openai\_base_client.py", line 793, in __init__
+    self._client = http_client or SyncHttpxClientWrapper(
+                                  ~~~~~~~~~~~~~~~~~~~~~~^
+        base_url=base_url,
+        ^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        follow_redirects=True,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-09-07 17:40:57,706 - AI_Recruiter - ERROR - Error processing resume: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-09-07 17:40:57,709 - AI_Recruiter - ERROR - Processing error: Client.__init__() got an unexpected keyword argument 'proxies'
+Traceback (most recent call last):
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\app.py", line 128, in main
+    result = asyncio.run(process_resume(file_path))
+  File "C:\Users\ACER\anaconda3\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\ACER\anaconda3\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ACER\anaconda3\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\app.py", line 53, in process_resume
+    orchestrator = OrchestratorAgent()
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\agents\orchestrator.py", line 12, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        name="Orchestrator",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        Maintain context and aggregate results from each stage.""",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\agents\base_agent.py", line 10, in __init__
+    self.ollama_client = OpenAI(
+                         ~~~~~~^
+        base_url="http://localhost:11434/v1",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        api_key="ollama",  # required but unused
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\aiagency\Lib\site-packages\openai\_client.py", line 112, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        version=__version__,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        _strict_response_validation=_strict_response_validation,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\aiagency\Lib\site-packages\openai\_base_client.py", line 793, in __init__
+    self._client = http_client or SyncHttpxClientWrapper(
+                                  ~~~~~~~~~~~~~~~~~~~~~~^
+        base_url=base_url,
+        ^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        follow_redirects=True,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-09-07 17:41:07,656 - AI_Recruiter - ERROR - Error processing resume: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-09-07 17:41:07,660 - AI_Recruiter - ERROR - Processing error: Client.__init__() got an unexpected keyword argument 'proxies'
+Traceback (most recent call last):
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\app.py", line 128, in main
+    result = asyncio.run(process_resume(file_path))
+  File "C:\Users\ACER\anaconda3\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\ACER\anaconda3\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ACER\anaconda3\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\app.py", line 53, in process_resume
+    orchestrator = OrchestratorAgent()
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\agents\orchestrator.py", line 12, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        name="Orchestrator",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        Maintain context and aggregate results from each stage.""",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\agents\base_agent.py", line 10, in __init__
+    self.ollama_client = OpenAI(
+                         ~~~~~~^
+        base_url="http://localhost:11434/v1",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        api_key="ollama",  # required but unused
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\aiagency\Lib\site-packages\openai\_client.py", line 112, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        version=__version__,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        _strict_response_validation=_strict_response_validation,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\MainPC\DevOps\swarm-writer-agents\ai-recruiter-agency\aiagency\Lib\site-packages\openai\_base_client.py", line 793, in __init__
+    self._client = http_client or SyncHttpxClientWrapper(
+                                  ~~~~~~~~~~~~~~~~~~~~~~^
+        base_url=base_url,
+        ^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        follow_redirects=True,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: Client.__init__() got an unexpected keyword argument 'proxies'
